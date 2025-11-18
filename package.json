@@ -1,0 +1,28 @@
+{
+  "name": "tunisia-real-estate",
+  "version": "1.0.0",
+  "description": "Tunisian Real Estate Platform - Property Sales for Promoters",
+  "scripts": {
+    "setup": "npm run install:frontend && npm run install:backend",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start"
+  },
+  "keywords": [
+    "real-estate",
+    "tunisia",
+    "property",
+    "promoters",
+    "react",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
