@@ -182,37 +182,12 @@ tunisia-real-estate/
 - **Locations**: Major Tunisian cities (Tunis, Sousse, Sfax, Hammamet, Monastir, etc.)
 - **Property Types**: Adapted to Tunisian real estate market
 
-## 📱 Features Removed from Original
-
-- ❌ Contact page
-- ❌ About page / Founders section
-- ❌ AI Property Hub
-- ❌ Rental properties (sales only)
-- ❌ Complex AI features
-- ❌ Team members section
-
 ## 🔒 Security
 
 - JWT-based authentication
 - Password hashing with bcryptjs
 - Protected routes for promoter actions
 - Role-based access control
-
-## 🚀 Deployment
-
-### Frontend (Vercel/Netlify)
-```bash
-cd frontend
-npm run build
-# Deploy dist/ folder
-```
-
-### Backend (Render/Railway/Heroku)
-```bash
-cd backend
-# Set environment variables
-# Deploy with Node.js
-```
 
 ## 📝 Environment Variables
 
